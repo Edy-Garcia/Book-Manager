@@ -1,0 +1,64 @@
+body { background: #F2F2F2; color: #260808; font-family: 'Poppins', system-ui, sans-serif; }
+
+#wrapper { min-height: 100vh; }
+
+#sidebar {
+    width: 240px;
+    min-width: 240px;
+    background: linear-gradient(180deg, #591212 0%, #260808 100%) !important;
+}
+
+#sidebar .nav-link { padding: .7rem 1rem; opacity: .85; }
+#sidebar .nav-link:hover { opacity: 1; background: rgba(255, 255, 255, .1); }
+#sidebar .active-link { opacity: 1; background: #F23030; font-weight: 600; }
+
+#content { min-width: 0; display: flex; flex-direction: column; }
+#content main { flex: 1; }
+
+.topbar { border-bottom: 3px solid #F23030 !important; }
+.topbar h1 { color: #591212; font-weight: 600; }
+
+.stat-card { border-left: .25rem solid #F23030; }
+.stat-card.green { border-left-color: #591212; }
+.stat-card.orange { border-left-color: #F26666; }
+
+/* ---- Botones (primary y success pasan a la paleta) ---- */
+.btn-primary {
+    --bs-btn-bg: #F23030; --bs-btn-border-color: #F23030;
+    --bs-btn-hover-bg: #591212; --bs-btn-hover-border-color: #591212;
+    --bs-btn-active-bg: #260808; --bs-btn-active-border-color: #260808;
+    font-weight: 600;
+}
+.btn-success {
+    --bs-btn-bg: #591212; --bs-btn-border-color: #591212;
+    --bs-btn-hover-bg: #260808; --bs-btn-hover-border-color: #260808;
+    --bs-btn-active-bg: #260808; --bs-btn-active-border-color: #260808;
+    font-weight: 600;
+}
+.btn-outline-primary {
+    --bs-btn-color: #F23030; --bs-btn-border-color: #F23030;
+    --bs-btn-hover-bg: #F23030; --bs-btn-hover-border-color: #F23030;
+}
+.btn-outline-danger {
+    --bs-btn-color: #591212; --bs-btn-border-color: #591212;
+    --bs-btn-hover-bg: #591212; --bs-btn-hover-border-color: #591212;
+}
+.text-primary { color: #F23030 !important; }
+.text-success { color: #591212 !important; }
+
+/* ---- Tablas, badges y formularios ---- */
+.table { --bs-table-hover-bg: rgba(242, 102, 102, .12); }
+.table-light { --bs-table-bg: #591212; --bs-table-color: #fff; --bs-table-border-color: #591212; }
+.text-bg-info { background-color: #F26666 !important; color: #260808 !important; }
+.text-bg-secondary { background-color: #260808 !important; color: #fff !important; }
+.form-label { font-weight: 600; color: #591212; }
+.form-control:focus, .form-select:focus {
+    border-color: #F26666;
+    box-shadow: 0 0 0 .25rem rgba(242, 48, 48, .2);
+}
+
+@media (max-width: 768px) {
+    #wrapper { flex-direction: column; }
+    #sidebar { width: 100%; min-width: 0; }
+    #sidebar .nav { flex-direction: row !important; flex-wrap: wrap; }
+}
